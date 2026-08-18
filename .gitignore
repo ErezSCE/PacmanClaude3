@@ -43,6 +43,11 @@ blob-report/
 .playwright/
 .vitest/
 junit.xml
+.angular/
+.turbo/
+.parcel-cache/
+bin/
+*.exe
 .conventions/
 .worktrees/
 .worktrees-failed/
