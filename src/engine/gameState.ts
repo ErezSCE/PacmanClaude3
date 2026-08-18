@@ -9,8 +9,9 @@ export const initialGameState: GameState = {
   level: 1,
   dotsEaten: 0,
   totalDots: 0,
-  ghostCombo: 0,
-  isPaused: false,
+  powerPelletActive: false,
+  frightTimer: 0,
+  extraLifeAwarded: false,
 };
 
 /** Reduces game state transitions in response to game actions. */
