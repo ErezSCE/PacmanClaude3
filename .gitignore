@@ -48,7 +48,6 @@ junit.xml
 .parcel-cache/
 bin/
 *.exe
-*.test
 .conventions/
 .worktrees/
 .worktrees-failed/
